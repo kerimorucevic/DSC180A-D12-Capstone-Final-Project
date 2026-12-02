@@ -152,3 +152,7 @@ Education
   
 Uncertain
 - Anything that’s vague where we cannot determine what the transaction was on falls here.
+
+## AI Notice:
+
+We used Claude to assist with this project as advised by our mentor and TA. It was extremely helpful when trying to use new libraries and models such as fastText and complex TFIDF algorithms. Although we were unfamiliar with how to use them and how they worked, Claude allowed us to apply them without fully understanding them, which shows how AI can be extremely advantageous when tasked with something you may not be fully equipped to complete. We were careful not to upload any of the private data that Prism provided us with, as that could potentially be leaked to outside sources!
